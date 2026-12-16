@@ -1,3 +1,5 @@
+![ArtSpace banner](docs/portfolio/banner.svg)
+
 # ArtSpace Art Gallery
 
 A beautiful art gallery website showcasing famous artists and their masterpieces - built with only HTML & CSS
@@ -39,3 +41,12 @@ All styling is done in `style.css` using modern CSS techniques including:
 ## License
 
 This project is for educational/demo purposes.
+
+## Visual identity
+Museum-inspired cream, editorial typography, terracotta accents and framed compositions.
+
+![Concept workflow](docs/portfolio/workflow.svg)
+
+![Color palette](docs/portfolio/palette.svg)
+
+[Art direction](docs/portfolio/ART-DIRECTION.md). Illustrations are concept artwork, not screenshots. Existing documentation is preserved; no new functional tests performed.
